@@ -1,28 +1,13 @@
 # Web3EaseKit
 
-![License](https://img.shields.io/badge/license-MIT-green)
-![npm](https://img.shields.io/npm/v/web3easekit)
-![Build](https://img.shields.io/travis/com/0xdhruvang/web3easekit)
-![Coverage](https://img.shields.io/codecov/c/github/0xDhruvang/web3easekit)
+A React prototype for connecting a wallet and interacting with a smart contract.
 
-Web3EaseKit is a comprehensive toolkit designed to simplify and enhance the user experience in Web3 applications. It provides a set of easy-to-use components and utilities that streamline the development of Ethereum-based applications, making blockchain interactions smoother and more intuitive for end-users.
+Start with [src/App.js](src/App.js). It renders the wallet button, the contract form and a container for notifications.
 
-## Upcoming Features
+## What’s wired up
 
-- **Network Switcher**: Seamlessly switch between Ethereum networks.
-- **Wallet Balance Display**: Automatically display the user's cryptocurrency and token balances.
-- **Transaction History Viewer**: Easily fetch and display a user's transaction history.
-- **Smart Contract Interaction UI**: Interact with smart contracts directly from the UI.
-- **Gas Price Selector**: Optimize transaction fees by selecting gas prices based on network conditions.
+The wallet button uses Web3Modal. The form still needs a signer, a contract address and an ABI. The wallet code also uses the ethers v5 provider API while the manifest specifies v6. Resolve that mismatch before testing a connection.
 
-...and much more.
+The network switcher, balance display, transaction history and gas controls are ideas for later.
 
-## Installation
-
-Install Web3EaseKit using npm:
-
-```bash
-
-# npm install web3easekit
-
-## Git URL : https://github.com/0xDhruvang/Web3EaseKit
+[Dhruvang Choudhari’s notes on the gap between connecting and signing](https://www.dhruvang.me/projects#web3easekit)
