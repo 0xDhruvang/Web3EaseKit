@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: If you use this software, please cite it and include the commit you used.
+type: software
+title: Web3EaseKit
+authors:
+- family-names: Choudhari
+  given-names: Dhruvang
+  orcid: https://orcid.org/0009-0001-6069-9410
+  website: https://www.dhruvang.me/
+abstract: A React prototype for connecting an Ethereum wallet and building a contract interaction form.
+repository-code: https://github.com/0xDhruvang/Web3EaseKit
+url: https://www.dhruvang.me/projects#web3easekit
